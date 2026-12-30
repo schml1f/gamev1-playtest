@@ -20,7 +20,7 @@ You don't need an account, and there's nothing else to install.
 
 You both need the same version. The number is in the corner of the main menu.
 
-In this version you move, climb and hit practice dummies together. The enemies are only in Single player so far.
+From version 0.3.0 on, you fight the test horde together. If one of you goes down, they get up at the entrance after a few seconds while the other fights on. **Restart fight** in the settings starts it over.
 
 The game goes online only when you choose Multiplayer or Join. It then uses Unity's sign-in and Relay services to connect the two of you, and it doesn't ask for your name.
 
