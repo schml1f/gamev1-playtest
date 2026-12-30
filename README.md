@@ -2,7 +2,9 @@
 
 An early two-player fighting test for Windows PCs. Everything in it will still change.
 
-**[Download GAMEV1.zip](https://github.com/schml1f/gamev1-playtest/releases/latest/download/GAMEV1.zip)**
+**[Download the newest version](https://github.com/schml1f/gamev1-playtest/releases/latest)**
+
+On that page, click the zip that starts with `GAMEV1`. Skip the two "Source code" files, they only hold this page's text.
 
 You don't need an account, and there's nothing else to install.
 
